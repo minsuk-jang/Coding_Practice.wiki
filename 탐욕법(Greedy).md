@@ -35,3 +35,5 @@
 * [1092. 배](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1092.java)
 * [1781. 컵라면](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1781.java)
 * [1758. 알바생 강호](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1758.java)
+* [2212. 센서](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2212.java)
+* [2828. 사과 담기 게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2828.java)
