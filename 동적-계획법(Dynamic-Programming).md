@@ -30,3 +30,4 @@
 * [2579. 계단 오르기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2579.java)
 * [1932. 정수 삼각형](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_1932.java)
 * [1103. 게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_1103.java)
+* [2133. 타일](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2133.java)
