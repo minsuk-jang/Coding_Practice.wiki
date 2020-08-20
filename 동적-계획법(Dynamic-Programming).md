@@ -32,3 +32,4 @@
 * [1103. 게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_1103.java)
 * [2133. 타일](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2133.java)
 * [9461. 파도반 수열](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9461.java)
+* [9251. LCS](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9251.java)
