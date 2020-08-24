@@ -39,3 +39,4 @@
 * [2828. 사과 담기 게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2828.java)
 * [2012. 등수 매기기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2012.java)
 * [1461. 도서관](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1461.java)
+* [1744. 수 묶기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1744.java)
