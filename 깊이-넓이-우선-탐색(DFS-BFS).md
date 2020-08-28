@@ -50,3 +50,4 @@
 * [4991. 로봇 청소기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_4991.java)
 * [3197. 백조의 호수](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_3197.java)
 * [13549. 숨박꼭질 3 ](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_13549.java)
+* [1525. 퍼즐](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_1525.java)
