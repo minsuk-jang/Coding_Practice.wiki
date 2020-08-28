@@ -35,3 +35,4 @@
 * [9251. LCS](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9251.java)
 * [9252. LCS2](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9252.java)
 * [11054. 가장 긴 바이토닉 수열](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_11054.java)
+* [1520. 내리막 길](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_1520.java)
