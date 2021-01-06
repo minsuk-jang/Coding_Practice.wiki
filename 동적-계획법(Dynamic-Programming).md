@@ -48,3 +48,5 @@
 * [2225. 합분해](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2225.java)
 * [11722. 가장 긴 감소하는 부분수열](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_11722.java)
 * [2748. 피보나치 수 2](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2748.java)
+* [7570. 줄 세우기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_7570.java)
+* [2631. 줄 세우기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2631.java)
