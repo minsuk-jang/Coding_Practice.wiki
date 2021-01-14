@@ -49,5 +49,5 @@
 * [11034. 캥거루 세마리2](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_11034.java)
 * [1434. 책 정리](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1434.java)
 * [2810. 컵홀더](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2810.java)
-* [15988. 1, 2, 3 더하기3](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_15988.java)
+* [18238. ZOAC 2](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_18238.java)
 * [17224. APC는 왜 서브태스크 대회가 되었을까?](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_17224.java)
