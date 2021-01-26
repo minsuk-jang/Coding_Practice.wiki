@@ -51,3 +51,7 @@
 * [2810. 컵홀더](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2810.java)
 * [18238. ZOAC 2](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_18238.java)
 * [17224. APC는 왜 서브태스크 대회가 되었을까?](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_17224.java)
+* [9440. 숫자 더하기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_9440.java)
+* [17262. 팬덤이 넘쳐 흘러](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_17262.java)
+* [2891. 카약과 강풍](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2891.java)
+* [15904. UCPC는 무엇의 약자일까?](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_15904.java)
