@@ -55,3 +55,5 @@
 * [17262. 팬덤이 넘쳐 흘러](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_17262.java)
 * [2891. 카약과 강풍](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2891.java)
 * [15904. UCPC는 무엇의 약자일까?](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_15904.java)
+* [12782. 비트 우정지수](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_12782.java)
+* [11256. 사탕](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_11256.java)
