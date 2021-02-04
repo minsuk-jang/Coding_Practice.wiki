@@ -51,3 +51,6 @@
 * [7570. 줄 세우기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_7570.java)
 * [2631. 줄 세우기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2631.java)
 * [15988. 1, 2, 3 더하기 3](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_15988.java)
+* [9625. BABBA](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9625.java)
+* [13301. 타일 장식물](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_13301.java)
+* [9655. 돌게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9655.java)
