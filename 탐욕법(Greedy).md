@@ -58,3 +58,5 @@
 * [12782. 비트 우정지수](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_12782.java)
 * [11256. 사탕](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_11256.java)
 * [16208. 귀찮음](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_16208.java)
+* [17521. Byte Coin](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_17521.java)
+* [16435. 스네이크버드](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_16435.java)
