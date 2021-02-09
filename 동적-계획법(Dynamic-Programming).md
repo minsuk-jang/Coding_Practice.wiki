@@ -55,3 +55,4 @@
 * [13301. 타일 장식물](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_13301.java)
 * [9655. 돌게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9655.java)
 * [14916. 거스름돈](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_14916.java)
+* [14936. 엘리베이터 장난](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_14936.java)
