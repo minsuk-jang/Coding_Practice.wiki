@@ -56,3 +56,5 @@
 * [9655. 돌게임](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_9655.java)
 * [14916. 거스름돈](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_14916.java)
 * [14936. 엘리베이터 장난](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_14936.java)
+* [19947. 투자의 귀재 배주형](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_19947.java)
+* [17626. Four Square](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_17626.java)
