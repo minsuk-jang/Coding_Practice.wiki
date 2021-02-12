@@ -58,3 +58,5 @@
 * [14936. 엘리베이터 장난](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_14936.java)
 * [19947. 투자의 귀재 배주형](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_19947.java)
 * [17626. Four Square](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_17626.java)
+* [2670. 연속부분최대곱](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_2670.java)
+* [8394. 악수](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/dp/problem_8394.java)
