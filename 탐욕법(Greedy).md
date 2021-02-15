@@ -62,3 +62,4 @@
 * [16435. 스네이크버드](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_16435.java)
 * [1817. 짐 챙기는 숌](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_1817.java)
 * [20363. 당근 키우기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_20363.java)
+* [2777. 숫자 놀이](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2777.java)
