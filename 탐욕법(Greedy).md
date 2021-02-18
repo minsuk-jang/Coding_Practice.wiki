@@ -64,9 +64,6 @@
 * [20363. 당근 키우기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_20363.java)
 * [2777. 숫자 놀이](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2777.java)
 * [2847. 게임을 만드는 동준이](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2847.java)
-* [2865. 나는 위대한 슈퍼스타K]
-(https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2865.java)
-* [9329. 패스트 푸드 상금]
-(https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_9329.java)
-* [13305. 주유소]
-(https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_13305.java)
+* [2865. 나는 위대한 슈퍼스타K](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2865.java)
+* [9329. 패스트 푸드 상금](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_9329.java)
+* [13305. 주유소](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_13305.java)
