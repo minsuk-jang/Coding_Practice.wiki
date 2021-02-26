@@ -67,3 +67,5 @@
 * [2865. 나는 위대한 슈퍼스타K](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2865.java)
 * [9329. 패스트 푸드 상금](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_9329.java)
 * [13305. 주유소](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_13305.java)
+* [13413. 오셀로 재배치](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_13413.java)
+* [2872. 우리집엔 도서관이 있어](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/greedy/problem_2872.java)
