@@ -6,3 +6,6 @@
 * [1590. 캠프가는 영식](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/sorting/problem_1590.java)
 * [2869. 달팽이는 올라가고 싶다.](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_2869.java)
 * [1920. 수 찾기](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_1920.java)
+* [13706. 제곱근](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_13706.java)
+* [1789. 수들의 합](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_1789.java)
+* [2417. 정수 제곱근](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_2417.java)
