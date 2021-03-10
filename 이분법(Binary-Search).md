@@ -9,3 +9,5 @@
 * [13706. 제곱근](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_13706.java)
 * [1789. 수들의 합](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_1789.java)
 * [2417. 정수 제곱근](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_2417.java)
+* [17266. 어두운 굴다리](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_17266.java)
+* [10816. 숫자 카드 2](https://github.com/jms8732/Coding_Practice/blob/master/Backjun/src/search_algorithm/problem_10816.java)
