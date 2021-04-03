@@ -7,3 +7,4 @@
 * [예산](https://github.com/jms8732/Coding_Practice/blob/master/programmers/src/programmers1/problem_29.java)
 * [숫자 게임](https://github.com/jms8732/Coding_Practice/blob/master/programmers/src/programmers1/problem_22.java)
 * [배달](https://github.com/jms8732/Coding_Practice/blob/master/programmers/src/programmers1/problem_21.java)
+* [스티커 모으기(2)](https://github.com/jms8732/Coding_Practice/blob/master/programmers/src/programmers2/problem_41.java)
